@@ -1,0 +1,20 @@
+# Environment variables & secrets
+.env
+*.env
+.env.local
+
+# Python virtual environment & cache
+ai-team/venv/
+__pycache__/
+*.pyc
+
+# Node & MERN build artifacts
+node_modules/
+frontend/dist/
+frontend/build/
+backend/uploads/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
